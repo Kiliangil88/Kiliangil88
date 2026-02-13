@@ -1,16 +1,77 @@
-## Hi there 👋
+# 👋 Hi, I'm Kilian Gil Royo
 
-<!--
-**Kiliangil88/Kiliangil88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Data Scientist  
+🧬 Background in Genetics & Bioinformatics  
+📊 Focused on Machine Learning, Statistical Modeling & Scientific Data  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+I’m a Data Scientist with a background in Genetics, currently working at the intersection of:
+
+- 📊 Data Science
+- 🤖 Machine Learning
+- 🧬 Genomic & Biological Data
+- 📈 Statistical Analysis
+
+I enjoy transforming complex datasets into structured, interpretable insights — especially in scientific and health-related domains.
+
+---
+## 🚀 Data Science Projects
+
+- Applied Data Science projects from academic training and personal development  
+- Real-world datasets and exploratory analysis  
+- Machine learning experimentation and data visualization  
+- Clear, structured, and well-documented analytical workflows  
+
+---
+
+## 🔬 Research Background
+
+My academic work has focused on:
+
+- Comparative genomics
+- Phylogenetic analysis
+- Antibiotic resistance gene distribution
+- Core-genome analysis
+- Integration of genomic and geographic data
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Programming
+- Python (pandas, numpy, scikit-learn, matplotlib)
+- SQL
+- Bash / Linux
+
+### 📊 Data & ML
+- Statistical Modeling
+- Supervised and unsupervised Learning
+- Data Cleaning & Integration
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+
+### 🧬 Bioinformatics
+- NCBI
+- CARD
+- Genome Analysis
+- Phylogenetic Tools
+
+---
+
+## 📌 Current Interests
+
+- Machine Learning applied to biological data
+- Predictive modeling in environmental systems
+- Data-driven health research
+- Geospatial data analysis
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/kilian-gil-royo-25938927a/
+- 📧 Email: kiliangil84@gmail.com
+
