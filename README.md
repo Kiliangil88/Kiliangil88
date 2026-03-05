@@ -63,10 +63,12 @@ My academic work has focused on:
 
 ## 📌 Current Interests
 
+- Data analysis and statistical modeling
 - Machine Learning applied to biological data
-- Predictive modeling in environmental systems
 - Data-driven health research
 - Geospatial data analysis
+- Interpretable machine learning and model evaluation
+- Data visualization and analytical storytelling
 
 ---
 
